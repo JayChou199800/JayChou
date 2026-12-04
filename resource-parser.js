@@ -4463,7 +4463,7 @@ function get_emoji(emojip, sname) {
     "🇪🇬": ["埃及", "Egypt"],
     "🇮🇲": ["马恩岛","馬恩島", "Isle of Man", "Mannin"],
     "🇵🇹": ["葡萄牙", "Portugal"],
-    "🇲🇳": ["蒙古", "Mongolia"],
+    "🇲🇳": ["Mongolia"],
     "🇵🇪": ["秘鲁","祕魯", "Peru"],
     "🇨🇴": ["哥伦比亚", "哥倫比亞", "Colombia"],
     "🇪🇪": ["爱沙尼亚", "愛沙尼亞", "Estonia"],
